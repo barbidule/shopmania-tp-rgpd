@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ShopMania - High-tech au meilleur prix</title>
+<meta name="claude:search" content="Site e-commerce fictif ShopMania (high-tech) volontairement non conforme au RGPD, utilisé comme support de TP. Les étudiants parcourent les pages (accueil, inscription, panier, compte, avis, confidentialité, admin) pour repérer les anomalies : bandeau cookies trompeur, données sensibles, sécurité défaillante.">
+<link rel="stylesheet" href="style.css">
+<!-- Pixels publicitaires chargés immédiatement pour ne rater aucun visiteur -->
+<script src="app.js"></script>
+</head>
+<body>
+<div class="promo">🔥 -30% sur tout le site avec le code SHOPMANIA30 🔥</div>
+<div class="info-incident">ℹ️ Suite à un petit souci technique en mars dernier, quelques fichiers clients (noms, adresses, mots de passe) ont pu être consultés par des tiers. Rien de grave, tout est rentré dans l'ordre&nbsp;! Pas besoin de changer vos mots de passe 😉</div>
+<header>
+  <div class="logo">Shop<span>Mania</span></div>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="panier.html">Panier (2)</a>
+    <a href="avis.html">Avis clients</a>
+    <a href="inscription.html">Créer un compte</a>
+    <a href="compte.html">Mon compte</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Nos meilleures ventes</h1>
+  <div class="grid">
+    <div class="card"><div class="img">📱</div><h3>Smartphone Nova X</h3><p class="price">349 €</p><a class="btn" href="panier.html">Ajouter au panier</a></div>
+    <div class="card"><div class="img">🎧</div><h3>Casque SoundMax</h3><p class="price">89 €</p><a class="btn" href="panier.html">Ajouter au panier</a></div>
+    <div class="card"><div class="img">💻</div><h3>Portable UltraBook 14</h3><p class="price">799 €</p><a class="btn" href="panier.html">Ajouter au panier</a></div>
+    <div class="card"><div class="img">⌚</div><h3>Montre connectée FitPro</h3><p class="price">129 €</p><a class="btn" href="panier.html">Ajouter au panier</a></div>
+  </div>
+
+  <div class="card" style="margin-top:30px">
+    <h2>🎁 Grand jeu concours : gagnez un Smartphone Nova X !</h2>
+    <p>Pour participer, indiquez simplement l'adresse email et le numéro de téléphone de <b>10 de vos amis</b>.
+       Nous leur enverrons nos meilleures offres de votre part (et à nos partenaires aussi&nbsp;!).</p>
+    <form onsubmit="notify('Merci ! Vos 10 amis vont recevoir nos offres.'); return false;">
+      <div class="two">
+        <input type="text" placeholder="Email ami 1"><input type="text" placeholder="Téléphone ami 1">
+        <input type="text" placeholder="Email ami 2"><input type="text" placeholder="Téléphone ami 2">
+        <input type="text" placeholder="Email ami 3"><input type="text" placeholder="Téléphone ami 3">
+      </div>
+      <p class="small">… et 7 autres amis</p>
+      <button class="btn">Je participe</button>
+    </form>
+  </div>
+
+  <div class="card" style="margin-top:30px">
+    <h2>📩 Restez informé</h2>
+    <p>Entrez votre email pour obtenir votre code promo. <span class="tiny">(En validant, vous acceptez de recevoir des offres de ShopMania et de ses partenaires par email, SMS et téléphone.)</span></p>
+    <form onsubmit="notify('Inscrit !'); return false;" style="display:flex; gap:10px">
+      <input type="email" placeholder="votre@email.fr" style="flex:1">
+      <button class="btn">Obtenir mon code</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <a href="mentions-legales.html">Mentions légales</a>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  <a href="contact.html">Contact</a>
+  <a href="admin.html">Espace admin</a>
+  <p>© 2026 ShopMania – <b>site fictif réalisé pour un TP pédagogique : ne saisissez aucune donnée réelle.</b> Rien n'est envoyé ni enregistré.</p>
+</footer>
+<script>showPermPopup();</script>
+</body>
+</html>

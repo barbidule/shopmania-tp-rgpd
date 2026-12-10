@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ShopMania - Créer un compte</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Shop<span>Mania</span></div>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="panier.html">Panier (2)</a>
+    <a href="avis.html">Avis clients</a>
+    <a href="inscription.html">Créer un compte</a>
+    <a href="compte.html">Mon compte</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Créer mon compte ShopMania</h1>
+  <p>Inscription ouverte à tous <b>dès 10 ans</b>, sans autorisation des parents !</p>
+
+  <div class="card">
+  <!-- Formulaire envoyé en HTTP simple (non chiffré) -->
+  <form action="http://shopmania.example/inscription.php" method="get" onsubmit="notify('Compte créé ! Votre mot de passe vous a été renvoyé en clair par email pour ne pas l\'oublier.'); return false;">
+    <h3>Identité</h3>
+    <div class="two">
+      <div class="row"><label>Civilité *</label><select required><option>M.</option><option>Mme</option></select></div>
+      <div class="row"><label>Date de naissance *</label><input type="date" required></div>
+      <div class="row"><label>Nom *</label><input type="text" required></div>
+      <div class="row"><label>Prénom *</label><input type="text" required></div>
+      <div class="row"><label>Lieu de naissance *</label><input type="text" required></div>
+      <div class="row"><label>N° de sécurité sociale *</label><input type="text" required placeholder="1 85 12 75 ..."></div>
+    </div>
+
+    <h3>Coordonnées</h3>
+    <div class="two">
+      <div class="row"><label>Email *</label><input type="email" required></div>
+      <div class="row"><label>Téléphone portable *</label><input type="tel" required></div>
+      <div class="row"><label>Adresse *</label><input type="text" required></div>
+      <div class="row"><label>Téléphone de votre employeur *</label><input type="tel" required></div>
+    </div>
+
+    <h3>Pour mieux vous connaître</h3>
+    <div class="two">
+      <div class="row"><label>Situation familiale *</label><select required><option>Célibataire</option><option>Marié(e)</option><option>Divorcé(e)</option><option>Veuf(ve)</option></select></div>
+      <div class="row"><label>Revenus annuels du foyer *</label><select required><option>&lt; 20 000 €</option><option>20 000 – 40 000 €</option><option>&gt; 40 000 €</option></select></div>
+      <div class="row"><label>Religion *</label><select required><option>Catholique</option><option>Musulmane</option><option>Juive</option><option>Protestante</option><option>Bouddhiste</option><option>Sans religion</option></select></div>
+      <div class="row"><label>Orientation politique *</label><select required><option>Gauche</option><option>Centre</option><option>Droite</option><option>Autre</option></select></div>
+      <div class="row"><label>Avez-vous une maladie chronique ? *</label><select required><option>Non</option><option>Oui (diabète, asthme…)</option></select></div>
+      <div class="row"><label>Photo de votre carte d'identité *</label><input type="file" required></div>
+    </div>
+
+    <h3>Sécurité</h3>
+    <div class="two">
+      <div class="row"><label>Mot de passe * <span class="small">(4 caractères minimum)</span></label><input type="text" minlength="4" required></div>
+      <div class="row"><label>Question secrète : nom de jeune fille de votre mère *</label><input type="text" required></div>
+    </div>
+
+    <div class="row check"><input type="checkbox" id="nl" checked> <label for="nl">Je souhaite recevoir la newsletter ShopMania</label></div>
+    <div class="row check"><input type="checkbox" id="part" checked> <label for="part">J'accepte que mes données soient transmises à des partenaires commerciaux</label></div>
+    <div class="row check"><input type="checkbox" id="cgu" required> <label for="cgu">J'accepte les CGV, la politique de confidentialité, l'utilisation de mes données à des fins publicitaires et leur revente *</label></div>
+
+    <button class="btn">Créer mon compte</button>
+    <p class="tiny">Les informations recueillies sont nécessaires. Voir nos conditions.</p>
+  </form>
+  </div>
+</main>
+
+<footer>
+  <a href="mentions-legales.html">Mentions légales</a>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  <a href="contact.html">Contact</a>
+  <a href="admin.html">Espace admin</a>
+  <p>© 2026 ShopMania – <b>site fictif réalisé pour un TP pédagogique : ne saisissez aucune donnée réelle.</b> Rien n'est envoyé ni enregistré.</p>
+</footer>
+</body>
+</html>

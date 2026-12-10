@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ShopMania - Panier et paiement</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Shop<span>Mania</span></div>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="panier.html">Panier (2)</a>
+    <a href="avis.html">Avis clients</a>
+    <a href="inscription.html">Créer un compte</a>
+    <a href="compte.html">Mon compte</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Mon panier</h1>
+  <div class="card">
+    <table>
+      <tr><th>Produit</th><th>Qté</th><th>Prix</th></tr>
+      <tr><td>📱 Smartphone Nova X</td><td>1</td><td>349 €</td></tr>
+      <tr><td>🎧 Casque SoundMax</td><td>1</td><td>89 €</td></tr>
+      <tr><td colspan="2"><b>Total</b></td><td><b>438 €</b></td></tr>
+    </table>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+    <h2>Paiement</h2>
+    <form onsubmit="notify('Paiement simulé : commande validée !'); return false;">
+      <div class="two">
+        <div class="row"><label>Titulaire de la carte</label><input type="text"></div>
+        <div class="row"><label>Numéro de carte</label><input type="text" placeholder="0000 0000 0000 0000"></div>
+        <div class="row"><label>Date d'expiration</label><input type="text" placeholder="MM/AA"></div>
+        <div class="row"><label>Cryptogramme (CVV)</label><input type="text" placeholder="123"></div>
+      </div>
+      <div class="row check"><input type="checkbox" id="save" checked> <label for="save">Enregistrer ma carte <b>et mon cryptogramme</b> pour mes prochains achats</label></div>
+      <div class="row check"><input type="checkbox" id="sms" checked> <label for="sms">Recevoir les offres de nos partenaires (assurances, crédits) par SMS</label></div>
+
+      <div class="card" style="background:#eef6ff; margin:16px 0">
+        <h3>💳 Paiement en 3 fois sans frais</h3>
+        <p>Notre algorithme <b>ScoreMania</b> analyse automatiquement votre profil (âge, code postal, situation familiale, historique de navigation)
+        pour décider si vous avez droit au paiement en 3 fois.</p>
+        <p style="color:#c0392b"><b>Résultat : refusé.</b> Cette décision est définitive et ne peut faire l'objet d'aucune contestation.</p>
+      </div>
+
+      <button class="btn">Payer 438 €</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <a href="mentions-legales.html">Mentions légales</a>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  <a href="contact.html">Contact</a>
+  <a href="admin.html">Espace admin</a>
+  <p>© 2026 ShopMania – <b>site fictif réalisé pour un TP pédagogique : ne saisissez aucune donnée réelle.</b> Rien n'est envoyé ni enregistré.</p>
+</footer>
+</body>
+</html>

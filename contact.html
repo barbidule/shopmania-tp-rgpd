@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ShopMania - Contact</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Shop<span>Mania</span></div>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="panier.html">Panier (2)</a>
+    <a href="avis.html">Avis clients</a>
+    <a href="inscription.html">Créer un compte</a>
+    <a href="compte.html">Mon compte</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Nous contacter</h1>
+  <div class="card">
+    <form onsubmit="notify('Message envoyé ! Votre adresse a été ajoutée à notre liste de diffusion.'); return false;">
+      <div class="two">
+        <div class="row"><label>Nom *</label><input type="text" required></div>
+        <div class="row"><label>Email *</label><input type="email" required></div>
+        <div class="row"><label>Date de naissance *</label><input type="date" required></div>
+        <div class="row"><label>Profession *</label><input type="text" required></div>
+      </div>
+      <div class="row"><label>Objet</label>
+        <select><option>Question sur une commande</option><option>Exercer mes droits RGPD</option><option>Autre</option></select></div>
+      <div class="row"><label>Message *</label><textarea rows="5" required></textarea></div>
+      <p class="small">Pour exercer vos droits (accès, rectification, suppression), merci d'utiliser plutôt le formulaire de la page
+        <a href="confidentialite.html">Politique de confidentialité</a> : les demandes envoyées ici ne sont pas traitées.</p>
+      <button class="btn">Envoyer</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <a href="mentions-legales.html">Mentions légales</a>
+  <a href="confidentialite.html">Politique de confidentialité</a>
+  <a href="contact.html">Contact</a>
+  <a href="admin.html">Espace admin</a>
+  <p>© 2026 ShopMania – <b>site fictif réalisé pour un TP pédagogique : ne saisissez aucune donnée réelle.</b> Rien n'est envoyé ni enregistré.</p>
+</footer>
+</body>
+</html>
