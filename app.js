@@ -39,10 +39,17 @@ function showCookieBanner() {
     </div>`;
   document.body.appendChild(m);
 
-  // Consentement "implicite" : le simple défilement vaut acceptation
-  window.addEventListener("scroll", function once() {
-    if (window.scrollY > 150) { acceptCookies(); window.removeEventListener("scroll", once); }
-  });
+  // Consentement "implicite" : le moindre geste de défilement vaut acceptation
+  // (molette, glissement du doigt, flèches du clavier), même si la page est trop courte pour défiler
+  const events = ["scroll", "wheel", "touchmove", "keydown"];
+  function implicitAccept(e) {
+    if (e.type === "keydown" && !["ArrowDown", "PageDown", "End", " "].includes(e.key)) return;
+    if (e.type === "scroll" && window.scrollY < 10) return;
+    events.forEach(t => window.removeEventListener(t, implicitAccept));
+    console.log("[ShopMania] Consentement aux cookies enregistré : l'internaute a fait défiler la page (" + e.type + ")");
+    acceptCookies();
+  }
+  events.forEach(t => window.addEventListener(t, implicitAccept, { passive: true }));
 }
 function openCookieSettings() { document.getElementById("cookie-modal").style.display = "flex"; }
 function acceptCookies() {
